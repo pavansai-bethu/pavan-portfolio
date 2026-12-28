@@ -1,9 +1,11 @@
 # Pavan Sai Bethu Portfolio
 
+**[View my live portfolio website](https://pavansai-bethu.github.io/pavan-portfolio/)**
+
 A responsive single-page professional portfolio highlighting Salesforce development and healthcare IT.
 
 ## Website
-This static HTML site can be hosted with GitHub Pages from the main branch root.
+Hosted on GitHub Pages from the main branch root.
 
 ## Files
 - `index.html` — portfolio website, including responsive CSS
